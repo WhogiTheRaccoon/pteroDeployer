@@ -17,9 +17,9 @@
     "@types/better-sqlite3": "^7.6.12",
     "better-sqlite3": "^11.8.1",
     "colors": "^1.4.0",
-    "discord.js": "^14.17.3",
-    "drizzle-orm": "^0.39.1",
-    "jspteroapi": "^1.11.3",
+    "discord.js": "^14.26.3",
+    "drizzle-orm": "^0.45.2",
+    "jspteroapi": "^1.11.4",
     "wokcommands": "^2.1.9"
   },
   "devDependencies": {
